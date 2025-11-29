@@ -1,0 +1,163 @@
+[
+  {
+    "productId": 1,
+    "label": "Tablette de chocolat",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 2.50
+  },
+  {
+    "productId": 2,
+    "label": "Le Rouge et le Noir",
+    "imported": false,
+    "productType": "LIVRES",
+    "priceExclTax": 12.90
+  },
+  {
+    "productId": 3,
+    "label": "Colchimax",
+    "imported": true,
+    "productType": "MEDICAMENTS",
+    "priceExclTax": 8.75
+  },
+  {
+    "productId": 4,
+    "label": "Doliprane",
+    "imported": false,
+    "productType": "MEDICAMENTS",
+    "priceExclTax": 5.50
+  },
+  {
+    "productId": 5,
+    "label": "Acupan",
+    "imported": true,
+    "productType": "MEDICAMENTS",
+    "priceExclTax": 6.25
+  },
+  {
+    "productId": 6,
+    "label": "Strepsils",
+    "imported": false,
+    "productType": "MEDICAMENTS",
+    "priceExclTax": 3.99
+  },
+  {
+    "productId": 7,
+    "label": "Les Misérables",
+    "imported": false,
+    "productType": "LIVRES",
+    "priceExclTax": 15.50
+  },
+  {
+    "productId": 8,
+    "label": "Les Trois Mousquetaires",
+    "imported": false,
+    "productType": "LIVRES",
+    "priceExclTax": 14.99
+  },
+  {
+    "productId": 9,
+    "label": "Can't Hurt Me",
+    "imported": true,
+    "productType": "LIVRES",
+    "priceExclTax": 19.50
+  },
+  {
+    "productId": 10,
+    "label": "Madame Bovary",
+    "imported": false,
+    "productType": "LIVRES",
+    "priceExclTax": 13.25
+  },
+  {
+    "productId": 11,
+    "label": "L'Assommoir",
+    "imported": false,
+    "productType": "LIVRES",
+    "priceExclTax": 10.75
+  },
+  {
+    "productId": 12,
+    "label": "Pain complet",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 1.99
+  },
+  {
+    "productId": 13,
+    "label": "Beurre demi-sel",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 3.17
+  },
+  {
+    "productId": 14,
+    "label": "Lait demi-écrémé",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 1.28
+  },
+  {
+    "productId": 15,
+    "label": "Camembert",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 4.73
+  },
+  {
+    "productId": 16,
+    "label": "Œufs fermiers",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 2.99
+  },
+  {
+    "productId": 17,
+    "label": "Huile d'olive",
+    "imported": true,
+    "productType": "NOURRITURE",
+    "priceExclTax": 9.50
+  },
+  {
+    "productId": 18,
+    "label": "Sucre en poudre",
+    "imported": false,
+    "productType": "NOURRITURE",
+    "priceExclTax": 0.99
+  },
+  {
+    "productId": 19,
+    "label": "Stylo bleu",
+    "imported": false,
+    "productType": "AUTRES",
+    "priceExclTax": 0.50
+  },
+  {
+    "productId": 20,
+    "label": "Cahier 200 pages",
+    "imported": false,
+    "productType": "AUTRES",
+    "priceExclTax": 2.36
+  },
+  {
+    "productId": 21,
+    "label": "Crayon graphite",
+    "imported": false,
+    "productType": "AUTRES",
+    "priceExclTax": 1.35
+  },
+  {
+    "productId": 22,
+    "label": "Gomme blanche",
+    "imported": false,
+    "productType": "AUTRES",
+    "priceExclTax": 0.36
+  },
+  {
+    "productId": 23,
+    "label": "Tasse en céramique",
+    "imported": true,
+    "productType": "AUTRES",
+    "priceExclTax": 7.99
+  }
+]

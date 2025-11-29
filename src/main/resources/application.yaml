@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: api-catalog-pricing
+app:
+  apis:
+    mock-api-products:
+      url: http://localhost:8080
+  cache:
+    products:
+      eviction-cron: "0 0 1 * * *"
